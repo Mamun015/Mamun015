@@ -16,7 +16,9 @@
 
 I'm an Android developer from **Bangladesh**. I build small, fast, privacy-first Android apps in Kotlin under the name **Cryndal** — free, with no ads and no account.
 
-Most of what I ship starts from one idea: an Android app should feel light, respect your privacy, and work well on any phone. I design, code and release everything myself.
+Most of what I ship starts from one idea: an Android app should feel light, respect your privacy, and work well on any phone. I decide what gets built, how it looks, what ships and what doesn't — and I test every build on real devices before it goes out. I write the code with AI coding assistants as a tool; the product decisions, the design, the bug hunting and the final call on every release are mine.
+
+Built with Kotlin, Jetpack Compose and AI pair programming.
 
 ## Featured work
 
